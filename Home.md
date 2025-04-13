@@ -41,6 +41,8 @@ The `server.js`:
 
 ### Deployment (Google App Engine)
 
+Deployed using: gcloud app deploy
+
 We use `app.yaml` to configure deployment:
 
 ```yaml
@@ -54,5 +56,3 @@ handlers:
     upload: public/index.html
   - url: /.*
     script: auto
-
-Deployed using: gcloud app deploy
